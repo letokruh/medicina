@@ -133,6 +133,10 @@ Each comes from a tested source and has a concrete consequence. Follow all of th
   never; the same for "vždy", "každý", "žádný", "vůbec". No intensifiers ("naprosto",
   "absolutně", "doslova", "extrémně", "rozhodně"): an ordinary fact gets an ordinary sentence.
   The contract test counts these.
+- A claim has a size too. A hypothesis is told as a hypothesis ("endosymbiotická teorie
+  vysvětluje…"), an attribution that historians dispute says so, and what a textbook or a paper
+  says is reported at the strength it has ("uvádí", not "dokazuje"). No test counts this; the
+  fact check in step 7 reads for it.
 - Every number and every "always / never / only" must survive the fact check in step 7. Prefer
   "zpravidla", "u člověka", "většinou" when that is the truth.
 - If a token will be misread aloud (symbols, abbreviations, foreign words), add it to `pronounce`.
@@ -230,7 +234,8 @@ and the attack below.
 Then have the content attacked: every claim that is false, misleading, unsupported, or differs
 from the workbook gets a source and a corrected Czech sentence of the same length and level, and
 so does anything the model would teach wrongly. Check numbers, absolutes, causal "protože",
-etymologies and history against sources (web search). In an interactive session give this to a
+etymologies and history against sources (web search), and whether each claim is told at the
+strength its source gives it. In an interactive session give this to a
 subagent whose only job is to refute the lesson; where subagents are not available, do it yourself
 as a separate pass with that single aim. Apply what is proven; where there is doubt, the workbook
 and a named source decide. Re-run the checks.
