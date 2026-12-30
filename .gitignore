@@ -7,3 +7,4 @@ voice/try_qwen.py
 .wrangler/
 .env.local
 .DS_Store
+__pycache__/

@@ -36,3 +36,14 @@ jobs:
   # ---------- product notes (medicina) ----------
   # ponytail: the lesson e2e (e2e/lesson.mjs) needs Chrome with AAC and a software GL, so it runs
   # locally with `npm run e2e`; move it here once a lesson changes without a human looking.
+
+  # Pacing and retry rules of the narration build, models stubbed (stdlib only).
+  voice-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest voice/test_build.py

@@ -36,7 +36,7 @@ rim-darkening shader. Fraunces for names and numerals, Figtree for text.
 
 ## Added the same evening
 
-6. **Optional narration** (`approved` 2026-11-13). A Czech voice reads the phase; the clip's clock drives the animation and the word being spoken is marked on the page. Lineage: Comenius again (word, picture and sound together); Mayer's modality and signalling principles (2001). Voice: Piper `cs_CZ-jirka-medium`, local, CC0 dataset. The cloned house voice (Qwen3-TTS) was tried and does not speak Czech intelligibly.
+6. **Optional narration** (`approved` 2026-11-13). A Czech voice reads the phase; the clip's clock drives the animation and the word being spoken is marked on the page. Lineage: Comenius again (word, picture and sound together); Mayer's modality and signalling principles (2001). Voice: Pocket TTS Czech in the house voice, read sentence by sentence with set pauses (voice B, chosen 13 Nov; `voice/build.py`). Piper `cs_CZ-jirka-medium` was the first voice and stays selectable (`--engine piper`). The cloned house voice (Qwen3-TTS) was tried and does not speak Czech intelligibly.
 
 7. **Progress measures depth, not points** (`proposed`). The record is a set of marks: what was looked at, which parts were opened, which "Víc do hloubky" and which questions were read, what was found, named and ordered. The home page shows them as plain counts per lesson. Marks are kept and not scored. Lineage: Montessori's record of work, kept for the teacher and the child, in place of grades.
 8. **The workbook leads** (`proposed`). Terms, the number of phases and the checkpoints follow the learner's own school workbook; where a university textbook says more, the lesson says so inside the deeper level.
