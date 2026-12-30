@@ -24,9 +24,11 @@ nuclear envelope, and walks every lesson step and the narration. Needs Google Ch
 
     node voice/dump.mjs && voice/build.py
 
-`dump.mjs` reads the text from the page; `build.py` speaks it with Piper `cs_CZ-jirka-medium`
-(CC0 dataset; put the `.onnx` and `.onnx.json` in `voice/models/`) and takes word times from
-Whisper listening to the result. Re-run both after any change to a phase's name, tip or description.
+`dump.mjs` reads the text from the page; `build.py` speaks it with Pocket TTS Czech in the house voice
+(prompt clip `voice/models/house-cs.wav`, kept out of the repository), one sentence at a time with set
+pauses, and takes word times from Whisper listening to the result. `--engine xtts|piper` selects the
+older voices (Piper needs `cs_CZ-jirka-medium.onnx` in `voice/models/`). `python3 -m unittest voice/test_build.py`
+checks the pacing and retry rules without loading a model. Re-run both after any change to a phase's name, tip or description.
 
 ## Content
 
